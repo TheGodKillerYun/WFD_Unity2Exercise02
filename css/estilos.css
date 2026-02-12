@@ -1,0 +1,12 @@
+section {
+    background-color: #ffc188;
+    padding: 20px 0;
+}
+
+img{
+    height: 300px !important;
+}
+
+.card{
+    margin-left: 6%;
+}
